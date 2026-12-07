@@ -119,3 +119,7 @@ goal（`create_goal` / `/goal`）才是"多轮自主推进"的正道：它有 `d
 - 自动续写继续消耗套餐 token（`tokenplan/qwen3.8-flash`），属"把订阅用出价值"的预期行为；
 - 只统计/只影响套餐 provider 之外的会话不做特殊处理：任何 provider 的 `max-tokens` 都会续，429 只对 token-limit 类文案生效；
 - 若官方将来内置 auto-resume，本插件即可废弃。
+
+## 许可证
+
+本仓库未单独声明许可证；要复用或分发请先在 Issue 里说明用途。
