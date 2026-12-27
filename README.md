@@ -1,8 +1,11 @@
 # dsh-auto-continue
 
-![lang](https://img.shields.io/badge/lang-JavaScript-informational) ![status](https://img.shields.io/badge/status-maintained-brightgreen)
+![lang](https://img.shields.io/badge/lang-JavaScript-informational) ![status](https://img.shields.io/badge/status-archived-inactive)
 
-> 嘻嘻，我一定要用 DeepSeek harness
+> **已退役（2026-12-27）**：本插件不再维护，自动续跑请改用 [HsiangNianian/dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)（npm `dsh-client-auto-continue`）。
+> Archived / retired — use HsiangNianian/dsh-auto-continue instead.
+>
+> > 嘻嘻，我一定要用 DeepSeek harness
 
 DSH 回合被 **max-tokens 输出上限**截断（UI 提示"已达到输出 token 上限…发送'继续'"）时，
 本插件自动补一条"请继续"；阿里 **Token Plan 429/token-limit** 触发时，冷却后自动重试；
